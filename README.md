@@ -7,7 +7,7 @@ Proyecto de investigación sobre la predicción y el análisis de los factores a
 
 ---
 
-## 📂 Contenido
+## Contenido
 
 | Archivo | Descripción |
 |---|---|
@@ -16,11 +16,11 @@ Proyecto de investigación sobre la predicción y el análisis de los factores a
 | `docs/Cell2Cell-Data-Documentation.pdf` | Documentación oficial de las variables (Duke University) |
 | `docs/Primera_entrega_Seminario.pdf` | Primera entrega del proyecto (planteamiento, antecedentes, objetivos) |
 
-> 💡 El notebook se puede leer directamente en GitHub con todos sus gráficos, sin necesidad de ejecutarlo.
+ El notebook se puede leer directamente en GitHub con todos sus gráficos, sin necesidad de ejecutarlo.
 
 ---
 
-## 📊 Los datos
+## Los datos
 
 **Cell2Cell** es un dataset con **datos reales** de clientes de una operadora de telefonía móvil de Estados Unidos (anónima por confidencialidad), publicado por el *Teradata Center for Customer Relationship Management* de la **Fuqua School of Business, Duke University**. Se utilizó en un torneo académico de modelos de churn cuyos resultados se publicaron en Neslin et al. (2006).
 
@@ -30,7 +30,7 @@ Proyecto de investigación sobre la predicción y el análisis de los factores a
 
 ---
 
-## 🔍 Contenido del EDA
+## Contenido del EDA
 
 0. Contexto del dataset
 1. Configuración del entorno
@@ -53,7 +53,7 @@ Proyecto de investigación sobre la predicción y el análisis de los factores a
 
 ---
 
-## 💡 Hallazgos principales
+## Hallazgos principales
 
 1. **Desbalance de clases:** 28.8% de los clientes abandona, lo que exige métricas como recall, F1 y AUC-ROC, además de técnicas de balanceo.
 2. **Efecto del fin de contrato:** el churn se dispara en los meses 11 y 12 de antigüedad (**44.6%** y **40.2%**), probablemente por el vencimiento de contratos de un año.
@@ -64,7 +64,7 @@ Proyecto de investigación sobre la predicción y el análisis de los factores a
 
 ---
 
-## ▶️ Cómo ejecutarlo
+## Cómo ejecutarlo
 
 ```bash
 git clone <url-de-este-repositorio>
