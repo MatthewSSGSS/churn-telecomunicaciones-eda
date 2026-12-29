@@ -5,6 +5,9 @@
 
 Proyecto de investigación sobre la predicción y el análisis de los factores asociados al abandono de clientes en una empresa de telecomunicaciones mediante Machine Learning. Este repositorio contiene el **Análisis Exploratorio de Datos (EDA)** del proyecto.
 
+
+> Esta fue la primera entrega. El proyecto terminado, con nueve modelos y uno propio, está en [prediccion-churn-telecom](https://github.com/MatthewSSGSS/prediccion-churn-telecom).
+
 ---
 
 ## Contenido
